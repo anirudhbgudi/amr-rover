@@ -1,0 +1,21 @@
+# ROS 2 Colcon build artifacts
+rover_ws/build/
+rover_ws/install/
+rover_ws/log/
+*.colcon/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+venv/
+.venv/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Logs & temp files
+*.log
+/tmp/
